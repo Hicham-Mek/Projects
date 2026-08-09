@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #222;
+  font-family: system-ui;
+  color: #fff;
+}
+.crud {
+  width: 70%;
+  margin: auto;
+}
+.head {
+  text-align: center;
+  text-transform: uppercase;
+  margin: 20px 0;
+}
+.input input,
+.output input {
+  width: 100%;
+  padding: 10px;
+  background-color: #111;
+  border: none;
+  outline: none;
+  margin: 5px 0;
+  border-radius: 5px;
+  color: #fff;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 15px;
+  background-color: rgb(57, 9, 102);
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.5s;
+  letter-spacing: 1px;
+}
+button:hover {
+  font-size: 15px;
+  letter-spacing: 1.5px;
+  background-color: rgb(76, 45, 106);
+}
+input:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.price input {
+  width: 20%;
+}
+.price small {
+  background-color: rgb(117, 30, 30);
+  padding: 2px;
+  border-radius: 1px;
+}
+.price small::before {
+  content: "Total : ";
+}
+.output .search-btns {
+  display: flex;
+  justify-content: space-between;
+}
+.output .search-btns button {
+  width: 45%;
+}
+/* delete all */
+.output > button {
+  display: none;
+  background-color: rgb(62, 15, 80);
+}
+.output > button:hover {
+  background-color: rgb(98, 24, 128);
+}
+table {
+  width: 100%;
+  margin: 10px 0;
+}
+table button:hover {
+  transform: none;
+}
+table th {
+  text-transform: uppercase;
+}
+table td {
+  text-align: center;
+  padding: 5px;
+}

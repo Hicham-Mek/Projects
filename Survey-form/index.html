@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300&family=Poppins&display=swap" rel="stylesheet">
+  <title>Survey-form</title>
+</head>
+<body>
+<div class="container">
+  <h1 id="title">freeCodeCamp Survey Form</h1>
+  <p id="description"><em>Thank you for taking the time to help us improve the platform</em></p>
+  
+  
+  <form action="" id="survey-form">
+  <div class="form-group ">
+    <label for="name" id="name-label" >Name</label><br>
+    <input class="form-control"  type="text" required  id="name" placeholder="Enter your name">
+  </div>
+
+
+   <div class="form-group">
+    <label for="email" id="email-label">Email</label><br>
+    <input class="form-control"  type="email" required id="email" placeholder="Enter your email">
+  </div>
+
+
+  <div class="form-group">
+     <label for="number" id="number-label" >Age <span>(optional)</span></label><br>
+    <input class="form-control"  type="number" id="number" min="0" max="100" placeholder="Age">
+  </div>
+
+
+  <div class="form-group">
+    <label for="dropdown">Which option best describes your current role?</label><br>
+    <select id="dropdown" class="form-control">
+      <option disabled selected >Select current role</option>
+      <option value="student">Student</option>
+      <option value="full Time Job ">Full Time Job</option>
+      <option value="full Time Learner">Full Time Learner</option>
+      <option value="prefer not to say">Prefer not to say</option>
+      <option value="other">Other</option>
+    </select>
+  </div>
+
+
+  <div class="form-group">
+    <label for="recommand">Would you recommend freeCodeCamp to a friend?</label><br>
+    <input type="radio" name="recommand"   value="definitely"   id="def" checked><label for="def">Definitely</label><br>
+    <input type="radio" name="recommand"   value="maybe"   id="may"><label for="may">Maybe</label><br>
+    <input type="radio"  name="recommand"  value="not sure"   id="not"><label for="not">Not sure</label>
+  </div>
+
+
+  <div class="form-group">
+    <p>What is your favorite feature of freeCodeCamp?</p>
+    <select class="form-control" id="feature">
+      <option disabled selected >Select an option</option>
+      <option value="challenges">Challenges</option>
+      <option value="rojects">Projects</option>
+      <option value="community">Community</option>
+      <option value="open source">Open source</option>
+    </select>
+  </div>
+
+
+  <div class="form-group">
+    <p>What would you like to see improved? <span>(Check all that apply)</span></p>
+    <input type="checkbox" id="skill1" name="skill1" value="Front-end Projects"><label for="skill1">Front-end Projects</label><br>
+    <input type="checkbox" id="skill2" name="skill2" value="Back-end Projects"><label for="skill2">Back-end Projects</label><br>
+    <input type="checkbox" id="skill3" name="skill3" value="Data Visualization"><label for="skill3">Data Visualization</label><br>
+    <input type="checkbox" id="skill4" name="skill4" value="Challenges"><label for="skill4">Challenges</label><br>
+    <input type="checkbox" id="skill5" name="skill5" value="Open Source Community"><label for="skill5">Open Source Community</label><br>
+    <input type="checkbox" id="skill6" name="skill6" value="Gitter help rooms"><label for="skill6">Gitter help rooms</label><br>
+    <input type="checkbox" id="skill7" name="skill7" value="Videos"><label for="skill7">Videos</label><br>
+    <input type="checkbox" id="skill8" name="skill8" value="City Meetups"><label for="skill8">City Meetups</label><br>
+    <input type="checkbox" id="skill9" name="skill9" value="Wiki"><label for="skill9">Wiki</label><br>
+    <input type="checkbox" id="skskill10" name="skill10" value="Forum"><label for="skill10">Forum</label><br>
+    <input type="checkbox" id="skskill11" name="skill11" value="Additional Courses"><label for="skill11">Additional Courses</label><br>
+  </div>
+
+
+  <div class="form-group">
+    <p>Any comments or suggestions?</p>
+    <textarea name="comment" id="comment" cols="30" rows="4" placeholder="Enter your comment here..."></textarea><br>
+  </div>
+
+
+  <div class="form-group ">
+    <input type="submit" id="submit">
+  </div>
+
+
+  </form>
+</div>
+</body>
+</html>

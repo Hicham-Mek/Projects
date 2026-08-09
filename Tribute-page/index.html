@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Norman Borlaug - Tribute Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary: #2c5f2d;
+      --primary-light: #97ba97;
+      --accent: #d4af37;
+      --bg-light: #f8f9fa;
+      --text-dark: #1a1a1a;
+      --text-muted: #5a5a5a;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      color: var(--text-dark);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--white);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+      border-radius: 20px;
+      overflow: hidden;
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Header Section */
+    .header-section {
+      background: linear-gradient(135deg, var(--primary) 0%, #1a3a1b 100%);
+      padding: 4rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    #title {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      color: var(--white);
+      margin-bottom: 1rem;
+      position: relative;
+      z-index: 1;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    .header-section > p {
+      font-size: 1.3rem;
+      color: var(--primary-light);
+      font-weight: 300;
+      position: relative;
+      z-index: 1;
+      letter-spacing: 1px;
+    }
+
+    /* Image Section */
+    #img-div {
+      background: var(--bg-light);
+      padding: 3rem 2rem;
+      margin: 3rem 2rem;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #img-div:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    #image {
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+      border-radius: 10px;
+      display: block;
+      margin: 0 auto 1.5rem;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      transition: transform 0.3s ease;
+    }
+
+    #img-div:hover #image {
+      transform: scale(1.02);
+    }
+
+    #img-caption {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      font-style: italic;
+      margin-top: 1rem;
+    }
+
+    /* Timeline Section */
+    #tribute-info {
+      padding: 3rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    #tribute-info > h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: var(--primary);
+      text-align: center;
+      margin-bottom: 3rem;
+      position: relative;
+      padding-bottom: 1rem;
+    }
+
+    #tribute-info > h3::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 4px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      position: relative;
+      padding-left: 3rem;
+      margin: 2rem 0;
+      text-align: left;
+      line-height: 1.8;
+      color: var(--text-dark);
+      font-size: 1.05rem;
+      transition: transform 0.2s ease;
+    }
+
+    li:hover {
+      transform: translateX(5px);
+    }
+
+    li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 12px;
+      height: 12px;
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.2);
+    }
+
+    li strong {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-right: 0.5rem;
+    }
+
+    /* Quote Section */
+    blockquote {
+      background: linear-gradient(135deg, var(--bg-light) 0%, #e8eef1 100%);
+      border-left: 5px solid var(--accent);
+      padding: 2rem 2.5rem;
+      margin: 3rem auto;
+      max-width: 800px;
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--text-dark);
+      line-height: 1.8;
+      border-radius: 0 10px 10px 0;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      position: relative;
+    }
+
+    blockquote::before {
+      content: '"';
+      font-size: 5rem;
+      color: var(--accent);
+      opacity: 0.3;
+      position: absolute;
+      top: -10px;
+      left: 15px;
+      font-family: Georgia, serif;
+    }
+
+    cite {
+      display: block;
+      text-align: right;
+      margin-top: 1.5rem;
+      font-style: normal;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    /* Footer Section */
+    .footer-section {
+      background: var(--bg-light);
+      padding: 3rem 2rem;
+      text-align: center;
+      margin-top: 3rem;
+      border-top: 3px solid var(--primary-light);
+    }
+
+    .footer-section h3 {
+      font-size: 1.2rem;
+      color: var(--text-dark);
+      line-height: 1.8;
+      font-weight: 500;
+    }
+
+    #tribute-link {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      position: relative;
+      padding-bottom: 2px;
+      transition: color 0.3s ease;
+    }
+
+    #tribute-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: width 0.3s ease;
+    }
+
+    #tribute-link:hover {
+      color: var(--accent);
+    }
+
+    #tribute-link:hover::after {
+      width: 100%;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      body {
+        padding: 1rem 0.5rem;
+      }
+
+      #title {
+        font-size: 2.5rem;
+      }
+
+      .header-section {
+        padding: 3rem 1.5rem;
+      }
+
+      .header-section > p {
+        font-size: 1.1rem;
+      }
+
+      #img-div {
+        margin: 2rem 1rem;
+        padding: 2rem 1rem;
+      }
+
+      #tribute-info {
+        padding: 2rem 1rem;
+      }
+
+      #tribute-info > h3 {
+        font-size: 1.8rem;
+      }
+
+      li {
+        padding-left: 2rem;
+        font-size: 1rem;
+      }
+
+      blockquote {
+        padding: 1.5rem 1.5rem;
+        font-size: 1.1rem;
+        margin: 2rem 1rem;
+      }
+
+      .footer-section {
+        padding: 2rem 1rem;
+      }
+
+      .footer-section h3 {
+        font-size: 1.1rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #title {
+        font-size: 2rem;
+      }
+
+      li {
+        margin: 1.5rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main id="main">
+    <div class="header-section">
+      <h1 id="title">Dr. Norman Borlaug</h1>
+      <p>The man who saved a billion lives</p>
+    </div>
+
+    <div id="img-div">
+      <img src="./images/tribute-page-main-image.jpg" alt="Dr. Norman Borlaug training biologists" id="image">
+      <figcaption id="img-caption">
+        Dr. Norman Borlaug, third from the left, trains biologists in Mexico on how to 
+        increase wheat yields - part of his life-long war on hunger.
+      </figcaption>
+    </div>
+
+    <div id="tribute-info">
+      <h3>Here's a time line of Dr. Borlaug's life:</h3>
+      <ul>
+        <li><strong>1914</strong> Born in Cresco, Iowa</li>
+        <li><strong>1933</strong> Leaves his family's farm to attend the University of Minnesota, thanks to a Depression era program known as the "National Youth Administration"</li>
+        <li><strong>1935</strong> Has to stop school and save up more money. Works in the Civilian Conservation Corps, helping starving Americans. "I saw how food changed them", he said. "All of this left scars on me."</li>
+        <li><strong>1937</strong> Finishes university and takes a job in the US Forestry Service</li>
+        <li><strong>1938</strong> Marries wife of 69 years Margret Gibson. Gets laid off due to budget cuts. Inspired by Elvin Charles Stakman, he returns to school study under Stakman, who teaches him about breeding pest-resistant plants.</li>
+        <li><strong>1941</strong> Tries to enroll in the military after the Pearl Harbor attack, but is rejected. Instead, the military asked his lab to work on waterproof adhesives, DDT to control malaria-transmitting mosquitoes, disinfectants, and other applied science.</li>
+        <li><strong>1942</strong> Receives a Ph.D. in Genetics and Plant Pathology</li>
+        <li><strong>1944</strong> Rejects a 100% salary increase from Dupont, leaves behind his pregnant wife, and flies to Mexico to head a new plant pathology program. Over the next 16 years, his team breeds 6,000 different strains of disease resistant wheat - including different varieties for each major climate on Earth.</li>
+        <li><strong>1945</strong> Discovers a way to grow wheat twice each season, doubling wheat yields</li>
+        <li><strong>1953</strong> Crosses a short, sturdy dwarf breed of wheat with a high-yielding American breed, creating a strain that responds well to fertilizer. It goes on to provide 95% of Mexico's wheat.</li>
+        <li><strong>1962</strong> Visits Delhi and brings his high-yielding strains of wheat to the Indian subcontinent in time to help mitigate mass starvation due to a rapidly expanding population</li>
+        <li><strong>1970</strong> Receives the Nobel Peace Prize</li>
+        <li><strong>1983</strong> Helps seven African countries dramatically increase their maize and sorghum yields</li>
+        <li><strong>1984</strong> Becomes a distinguished professor at Texas A&M University</li>
+        <li><strong>2005</strong> States "we will have to double the world food supply by 2050." Argues that genetically modified crops are the only way we can meet the demand, as we run out of arable land. Says that GM crops are not inherently dangerous because "we've been genetically modifying plants and animals for a long time. Long before we called it science, people were selecting the best breeds."</li>
+        <li><strong>2009</strong> Dies at the age of 95.</li>
+      </ul>
+
+      <blockquote>
+        "Borlaug's life and achievement are testimony to the far-reaching contribution that one man's towering intellect, persistence and scientific vision can make to human peace and progress."
+        <cite>— Indian Prime Minister Manmohan Singh</cite>
+      </blockquote>
+    </div>
+
+    <div class="footer-section">
+      <h3>
+        If you have time, you should read more about this incredible human being on his 
+        <a href="https://en.wikipedia.org/wiki/Norman_Borlaug" target="_blank" id="tribute-link">Wikipedia entry</a>.
+      </h3>
+    </div>
+  </main>
+</body>
+</html>
